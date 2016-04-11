@@ -6,8 +6,8 @@
 
 # **Documentación Entrega 1**
 
-1. [Entrevista](https://github.com/OrlandoniE91/CouchInn-Proyect/blob/master/Entrevista.pdf)
+1. [Entrevista](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Entrega%201/Entrevista.doc)
 
-1. [SRS](https://github.com/OrlandoniE91/CouchInn-Proyect/blob/master/SRS.pdf)
+1. [SRS](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Entrega%201/SRS.doc)
 
 
