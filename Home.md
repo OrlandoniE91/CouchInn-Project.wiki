@@ -11,4 +11,4 @@
 1. [SRS](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Entrega%201/SRS.doc)
 
 # **Documentación Entrega 2**
-2.[Modelado](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Entrega2/modelado.jpg)
+2. [Modelado](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Entrega2/modelado.jpg)
