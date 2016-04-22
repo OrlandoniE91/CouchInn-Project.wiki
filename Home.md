@@ -10,5 +10,11 @@
 
 1. [SRS](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Entrega%201/SRS.doc)
 
+# **Documentación Reentrega 1**
+
+1. [Entrevista](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Reentrega%201/Entrevista%20Correcci%C3%B3n.doc)
+
+1. [SRS](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Reentrega%201/SRS%20Correcci%C3%B3n.doc)
+
 # **Documentación Entrega 2**
 2. [Modelado](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Entrega2/modelado.jpg)
