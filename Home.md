@@ -18,3 +18,6 @@
 
 # **Documentación Entrega 2**
 2. [Modelado](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Entrega2/modelado.jpg)
+
+# **Documentación Reentrega2 **
+2. [Modelado](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Reentrega2/modelado2.jpg)
