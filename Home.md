@@ -23,4 +23,4 @@
 2. [Modelado](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Reentrega2/modelado2.jpg)
 
 # **Documentación Entrega 3**
-[PGP](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Entrega%203/PGP-2016.doc)
+1. [PGP](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Entrega%203/PGP-2016.doc)
