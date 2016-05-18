@@ -24,3 +24,11 @@
 
 # **Documentación Entrega 3**
 1. [PGP](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Entrega%203/PGP-2016.doc)
+
+# **Documentación Reentrega 3**
+1. [PGP](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Reentrega%203/PGP-2016-correccion.doc)
+
+# **Documentación Entrega 4**
+1. [Diseño de interfaces](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Entrega%204/Dise%C3%B1o-de-Interfaces.doc)
+
+1. [Riesgos](https://github.com/OrlandoniE91/CouchInn-Project/blob/master/Entrega%204/Riesgos.doc)
